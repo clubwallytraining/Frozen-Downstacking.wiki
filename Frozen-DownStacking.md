@@ -1,3 +1,6 @@
+* Has this page been updated since you last checked the site?    
+  Check the `Timestamp` above ^  
+
 # **WIP**     
 
 First, just wanted to say thank you for all 
