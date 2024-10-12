@@ -14,17 +14,21 @@ this site is a work in progress
 
 - more will be added over the next few days. 
 
-### Quick Notes:
+# Common Misplaced things/ Notes:
 
-- `Raw Biscuits`, `Fruit`, `Whipped Cream` and `Desert Pies` go with `Bread and Chicken`
+- I will try to add more boxes for quick reference, but this is time consuming, I will not do this for all boxes for multiple reasons, like future box changes, mod changes etc. So only misplaced boxes will be shown and updated.
 
-- Separate Bunker Chicken, please (scans as A31). 
+- `Raw Biscuits`, `Fruit`, `Whipped Cream` and `Dessert Pies` go with `Bread and Chicken`
 
 - Hashbrowns go with French Fries
 
 - If the `Chicken, Bread, Fruit and Pies` Pallet is too much,     
    I'm open to a better way, I was thinking about putting     
    the chicken on it's own L cart also, but that may be too much.
+
+- Separate Bunker Chicken, please (scans as A31). 
+
+![](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/misplaced%20boxes/Bunker%20Chicken/beef%20turkey%20rolls.png)
 
 
 
