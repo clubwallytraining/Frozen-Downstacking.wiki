@@ -6,7 +6,11 @@
 ### **WIP**  
 this site is a work in progress     
 ***  
-# Downstacking Guide Image available [here](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/frozen%20downstack%20schematic.png).
+# Downstacking Guide
+
+![](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/frozen%20downstack%20schematic.png)     
+
+- currently this is only an over view of what the pallets actually are. And what Aisles they correspond with. **This is NOT** a floor Guide to put the pallets in produce. 
 
 - more will be added over the next few days. 
 
