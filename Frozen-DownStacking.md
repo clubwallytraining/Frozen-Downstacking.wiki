@@ -29,6 +29,6 @@ this site is a work in progress
 - Separate Bunker Chicken, please (scans as A31). 
 
 
-<img src= "https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/misplaced%20boxes/Bunker%20Chicken/beef%20turkey%20rolls.png" width="250" height="250">
+<img src= "https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/misplaced%20boxes/Bunker%20Chicken/beef%20turkey%20rolls.png" width="180" height="180">
 
 
