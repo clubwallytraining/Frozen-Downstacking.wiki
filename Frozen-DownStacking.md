@@ -6,7 +6,7 @@
 ### **WIP**  
 this site is a work in progress     
 ***  
-### Quick Scan Sheet available [here](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/frozen%20downstack%20schematic.png).
+# Downstacking Guide Image available [here](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/frozen%20downstack%20schematic.png).
 
 - more will be added over the next few days. 
 
