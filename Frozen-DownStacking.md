@@ -22,7 +22,7 @@ this site is a work in progress
 
 - Hashbrowns go with French Fries
 
-- If the `Chicken, Bread, Fruit and Pies` Pallet is too much,     
+- If the `Chicken, Bread, Fruit and Pies` Pallet is too much product,     
    I'm open to a better way, I was thinking about putting     
    the chicken on it's own L cart also, but that may be too much.
 
