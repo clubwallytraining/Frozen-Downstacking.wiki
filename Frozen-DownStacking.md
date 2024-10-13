@@ -9,6 +9,7 @@ this site is a work in progress
 # Downstacking Guide
 
 ![](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/Downstack%20floor%20plan.png)     
+- [Click here for enlarged image ](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/Downstack%20floor%20plan.png)     
 
 - I made this updated guide based on the feedback from you. I may have put some pallets in the wrong order, so please correct me if so.
 
