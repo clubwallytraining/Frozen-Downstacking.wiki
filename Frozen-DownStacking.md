@@ -13,7 +13,7 @@ this site is a work in progress
 
 - I made this updated guide based on the feedback from you. I may have put some pallets in the wrong order, so please correct me if so.
 
-- if you are unsure where a box goes, scan the barcode to find the aisle location that corresponds with the diagram, a few common misplaced boxes will be listed below their correct pallet 
+- if you are unsure where a box goes, scan the barcode to find the aisle location that corresponds with the diagram, a few common misplaced boxes will be listed below with their correct pallet location
 
 - Original [image available here](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/frozen%20downstack%20schematic.png) if you prefer it for now
 
