@@ -32,4 +32,13 @@ this site is a work in progress
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Bunker%20Chicken/topchick.png" width="180" height="180">
 
+- # Deli   
+
+<img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Deli/Kings%20Hawaiian.png" width="240" height="180">
+
+<img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Deli/Pita%20Bread.png" width="240" height="180">
+
+<img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Deli/Sweet%20Baked%20Goods.png" width="240" height="180">  
+  
+
 
