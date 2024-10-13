@@ -8,25 +8,21 @@ this site is a work in progress
 ***  
 # Downstacking Guide
 
-![](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/frozen%20downstack%20schematic.png)     
+![](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/Downstack%20floor%20plan.png)     
 
-- currently this is only an overview of what the pallets actually are. And what Aisles they correspond with. **This is NOT** a floor Guide to put the pallets in produce. 
+- I made this updated guide based on the feedback from you. I may have put some pallets in the wrong order, so please correct me if so.
 
-- more will be added over the next few days. 
+- if you are unsure where a box goes, scan the barcode to find the aisle location that corresponds with the diagram, a few common misplaced boxes will be listed below their correct pallet 
+
+- Original [image available here](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/frozen%20downstack%20schematic.png) if you prefer it for now
+
+
 
 # Common Misplaced things/ Notes:
 
 - I will try to add more boxes for quick reference, but this is time consuming, I will not do this for all boxes for multiple reasons, like future box changes, mod changes etc. So only misplaced boxes will be shown and updated.
 
-- `Raw Biscuits`, `Fruit`, `Whipped Cream` and `Dessert Pies` go with `Bread and Chicken`
-
-- Hashbrowns go with French Fries
-
-- If the `Chicken, Bread, Fruit and Pies` Pallet is too much product,     
-   I'm open to a better way, I was thinking about putting     
-   the chicken on it's own L cart also, but that may be too much.
-
-- Separate Bunker Chicken, please (scans as A31). 
+- # Bunker Chicken (scans as A31). 
 
 
 <img src= "https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/misplaced%20boxes/Bunker%20Chicken/beef%20turkey%20rolls.png" width="180" height="180">
