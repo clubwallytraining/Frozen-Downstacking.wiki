@@ -6,18 +6,6 @@
 ### **WIP**  
 this site is a work in progress     
 ***  
-# Downstacking Guide
-
-![](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/Downstack%20floor%20plan.png)     
-- [Click here for enlarged image ](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/Downstack%20floor%20plan.png)     
-
-- I made this updated guide based on the feedback from you. I may have put some pallets in the wrong order, so please correct me if so.
-
-- if you are unsure where a box goes, scan the barcode to find the aisle location that corresponds with the diagram, a few common misplaced boxes will be listed below with their correct pallet location
-
-- Original [image available here](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/frozen%20downstack%20schematic.png) if you prefer it for now
-
-
 
 # Common Misplaced things/ Notes:
 
@@ -39,6 +27,23 @@ this site is a work in progress
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Deli/Pita%20Bread.png" width="240" height="180">
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Deli/Sweet%20Baked%20Goods.png" width="240" height="180">  
+
+- # Apps      
+
+<img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Apps/Farmrich%20mozz.png" width="240" height="180">  
+
+# Downstacking Guide
+
+![](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/Downstack%20floor%20plan.png)     
+- [Click here for enlarged image ](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/Downstack%20floor%20plan.png)     
+
+- if you are unsure where a box goes, scan the barcode to find the aisle location that corresponds with the diagram, a few common misplaced boxes will be listed below with their correct pallet location
+
+- Original [image available here](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/frozen%20downstack%20schematic.png) if you prefer it for now
+
+
+
+
   
 
 
