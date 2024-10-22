@@ -43,6 +43,8 @@ this site is a work in progress
 
 - Original [image available here](https://raw.githubusercontent.com/clubwallytraining/Frozen-Downstacking/refs/heads/main/resources/frozen%20downstack%20schematic.png) if you prefer it for now
 
+<img src= "[link here]" width="180" height="180">
+
 
 
 
