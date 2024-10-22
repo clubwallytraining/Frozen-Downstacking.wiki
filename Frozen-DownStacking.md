@@ -5,6 +5,7 @@
 
 ### **WIP**  
 this site is a work in progress, blue text are links     
+the page was getting too clogged, below are two links, one for quick box reference and the other is the schematic. Both combined with scanning the boxes  for the correct pallet location is suggested.
 ***  
 
 # [Common Misplaced things/ Notes](https://github.com/clubwallytraining/Frozen-Downstacking/wiki/Common-Misplaced-Things--Notes)     
