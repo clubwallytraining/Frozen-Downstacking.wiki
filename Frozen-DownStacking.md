@@ -4,9 +4,10 @@
 # **First, just wanted to say thank you for all  that you do and I hope you have a great day.**
 
 ### **WIP**  
-this site is a work in progress, blue text are links      
+this site is a work in progress, ** blue text are links **      
     
-the page was getting too clogged, below are two links, one for quick box reference, and the other is the schematic. Both combined with scanning the boxes  for the correct pallet location is suggested.
+the page was getting too clogged, below are three links, one for quick box reference, one is the schematic, the last is a quick explanation of where Chicken goes.  
+** Scanning the boxes for the correct pallet location is suggested. **
 ***  
 
 # [Common Misplaced things/ Notes](https://github.com/clubwallytraining/Frozen-Downstacking/wiki/Common-Misplaced-Things--Notes)     
