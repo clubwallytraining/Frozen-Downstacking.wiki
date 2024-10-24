@@ -16,8 +16,9 @@
 
    
 
-<details>
-<summary><h3>Deli </h3></summary>   
+
+<h3>Deli </h3>  
+<details><summary></summary>
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Deli/Kings%20Hawaiian.png" width="240" height="180">
 
@@ -26,10 +27,13 @@
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Deli/Sweet%20Baked%20Goods.png" width="240" height="180">  
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Deli/St%20Pierre%20Waffles.png" width="240" height="180">
+
 </details>
 
-<details>
-<summary><h3>Apps </h3></summary>    
+
+<h3>Apps </h3>
+
+<details><summary></summary>   
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Apps/Farmrich%20mozz.png" width="240" height="180">
 
@@ -40,10 +44,13 @@
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Apps/tyson%20bites.png" width="200" height="180">
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Apps/tyson%20chicken%20fries.png" width="200" height="180">
+
 </details>
 
-<details>
-<summary><h3>Bread, Biscuits, Fruit, Dessert Pies, A4 Chicken</h3></summary>   
+
+<h3>Bread, Biscuits, Fruit, Dessert Pies, A4 Chicken</h3> 
+
+<details><summary></summary>  
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Bread%2C%20Biscuits%2C%20Fruit%2C%20Dessert%20Pies/Ravioli.png" width="220" height="160"> 
 
