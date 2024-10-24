@@ -1,9 +1,10 @@
 - I will try to add more boxes for quick reference, but this is time consuming, I will not do this for all boxes for multiple reasons, like future box changes, mod changes etc. So only misplaced boxes will be shown and updated.
 
 <h2>These are drop down menus now &#8681;</h2>               
-<details>
-<summary><h3>Bunker Chicken (scans as A31).</h3></summary>
 
+<h3>Bunker Chicken (scans as A31).</h3>
+
+<details><summary></summary>
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Bunker%20Chicken/40poundchicken.png" width="240" height="180">
 
@@ -11,7 +12,9 @@
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Bunker%20Chicken/topchick.png" width="180" height="180">
 
-</details>     
+</details>
+
+   
 
 <details>
 <summary><h3>Deli </h3></summary>   
