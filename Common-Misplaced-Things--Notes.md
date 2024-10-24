@@ -58,4 +58,6 @@
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Bread%2C%20Biscuits%2C%20Fruit%2C%20Dessert%20Pies/Cinnamon%20roll.png" width="180" height="180">
 </details>
 
-<img src= "[link here]" width="180" height="180">
+<br>
+<br>
+<img src= "[link here]" width="0" height="0">
