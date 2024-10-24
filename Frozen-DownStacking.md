@@ -1,7 +1,8 @@
 * Has this page been updated since you last checked the site?    
   Check the `Timestamp` above ^  
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=GITHUB-USERNAME&label=Profile%20views&color=orange&style=flat" alt="GITHUB-USERNAME" /> </p>
 
+
+![GitHub Views](https://komarev.com/ghpvc/?username=clubwallytraining&color=orange&style=plastic)
 # **First, just wanted to say thank you for all  that you do and I hope you have a great day.**
 
 ### **WIP**  
