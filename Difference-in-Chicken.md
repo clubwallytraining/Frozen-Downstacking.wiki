@@ -4,7 +4,7 @@
 
 ## Bunker Chicken
 - again scans as A31, please stop putting these with bread, pies, fruit and A4 Chicken 
-  <br> I always see 3 extra L carts in the back between the break room and rolling bins, so there should always be enough for this     
+  <br> I usually find 3 extra L carts in the back between the break room and rolling bins, so there should be enough for this     
 - 40 pound boxes     
 - top chick     
 - turkeys     
