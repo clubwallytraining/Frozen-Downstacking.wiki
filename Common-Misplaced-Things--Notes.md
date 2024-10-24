@@ -3,14 +3,14 @@
 <h2>These are drop down menus now &#8681;</h2>     
 <br>
 <details>
-<summary><h1>Bunker Chicken (scans as A31).</h1></summary>
+<h1>Bunker Chicken (scans as A31).</h1><summary>
 
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Bunker%20Chicken/40poundchicken.png" width="240" height="180">
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Bunker%20Chicken/beef%20turkey%20rolls.png" width="240" height="180">
 
-<img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Bunker%20Chicken/topchick.png" width="180" height="180">
+<img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Bunker%20Chicken/topchick.png" width="180" height="180"></summary>
 </details>     
 
 <details>
