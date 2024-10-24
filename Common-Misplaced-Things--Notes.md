@@ -3,7 +3,7 @@
 <h2>These are drop down menus now &#8681;</h2>     
 <br>
 <details>
- <summary><h1> Bunker Chicken (scans as A31).</h1></summary>
+<summary><h1>Bunker Chicken (scans as A31).</h1></summary>
 
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Bunker%20Chicken/40poundchicken.png" width="240" height="180">
@@ -14,7 +14,7 @@
 </details>     
 
 <details>
-<summary><h1> Deli </h1></summary>   
+<summary><h1>Deli </h1></summary>   
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Deli/Kings%20Hawaiian.png" width="240" height="180">
 
@@ -26,7 +26,7 @@
 </details>
 
 <details>
-<summary><h1> Apps </h1></summary>    
+<summary><h1>Apps </h1></summary>    
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Apps/Farmrich%20mozz.png" width="240" height="180">
 
@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary><h1> Bread, Biscuits, Fruit, Dessert Pies, A4 Chicken</h1></summary>   
+<summary><h1>Bread, Biscuits, Fruit, Dessert Pies, A4 Chicken</h1></summary>   
 
 <img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/Bread%2C%20Biscuits%2C%20Fruit%2C%20Dessert%20Pies/Ravioli.png" width="220" height="160"> 
 
