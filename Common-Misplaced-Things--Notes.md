@@ -1,6 +1,6 @@
 - I will try to add more boxes for quick reference, but this is time consuming, I will not do this for all boxes for multiple reasons, like future box changes, mod changes etc. So only misplaced boxes will be shown and updated.
 
-<h2>These are drop down menus now 🡇</h2>
+<h2>These are drop down menus now &#8681;</h2>
 
 <details>
  <summary><h1> Bunker Chicken (scans as A31).</h1></summary>
