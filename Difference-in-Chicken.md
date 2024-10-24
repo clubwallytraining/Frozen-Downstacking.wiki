@@ -1,4 +1,4 @@
-**There is a bit of confusion on where chicken goes, still, so I will try to explain another way.**
+**There is a bit of confusion on where chicken goes, so I will try to explain another way.**
 
 **some boxes are available for quick reference click the "&#x25B6; boxes" below to see the images **
 
