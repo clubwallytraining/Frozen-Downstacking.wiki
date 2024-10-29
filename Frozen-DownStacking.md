@@ -2,7 +2,6 @@
   Check the `Timestamp` above ^  
 
 
-![GitHub Views](https://komarev.com/ghpvc/?username=clubwallytraining&color=orange&style=plastic)
 # **First, just wanted to say thank you for all  that you do and I hope you have a great day.**
 
 ### **WIP**  
