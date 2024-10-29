@@ -1,5 +1,10 @@
 **There is a bit of confusion on where chicken goes, so I will try to explain another way.**
 
+<img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/before.png" width="640" height="360">
+<img src= "https://github.com/clubwallytraining/Frozen-Downstacking/blob/main/resources/misplaced%20boxes/after.png" width="640" height="360">
+
+
+
 **some boxes are available for quick reference click the "&#x25B6; boxes" below to see the images **
 
 ## Bunker Chicken
