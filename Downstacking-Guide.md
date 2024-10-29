@@ -1,4 +1,4 @@
-#Feature Pallets
+# Feature Pallets
 
 PLease separate any feature quantity onto their own pallet, do not mix them in with other freight, as seen in the picture below. If you need extra room place a pallet in the freezer to downstack on.
 
